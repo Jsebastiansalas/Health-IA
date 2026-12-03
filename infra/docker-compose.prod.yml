@@ -74,7 +74,7 @@ services:
     networks: [interna]
 
   redis:
-    image: redis:7-alpine
+    image: redis:8-alpine
     restart: unless-stopped
     # noeviction: Redis guarda la cola de trabajos y los límites; nunca debe descartar claves.
     command: ["redis-server", "--requirepass", "${REDIS_PASSWORD:?defina REDIS_PASSWORD}",
