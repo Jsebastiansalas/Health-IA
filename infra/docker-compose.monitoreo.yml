@@ -46,7 +46,7 @@ services:
   # Visita el sitio como cualquier persona.
   blackbox:
     <<: *comun
-    image: prom/blackbox-exporter:v0.29.1
+    image: prom/blackbox-exporter:v0.30.0
     command: ["--config.file=/etc/medtender/blackbox.yml"]
     volumes:
       - ./monitoreo:/etc/medtender:ro
