@@ -1,4 +1,4 @@
-FROM python:3.12-slim
+FROM python:3.13-slim
 
 # Tesseract OCR con datos de español y detección de orientación (OSD) para páginas rotadas.
 # `upgrade`: parches de seguridad del sistema publicados después de la imagen base.
